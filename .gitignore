@@ -1,0 +1,18 @@
+# Track only the public source, tests, and documentation.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/build.ps1
+!/src/
+/src/*
+!/src/*.cs
+!/src/MagpieTalk.ico
+!/tests/
+/tests/*
+!/tests/Probe.cs
+!/tests/check.ps1
+!/docs/
+/docs/*
+!/docs/icon.png
+!/docs/testing.md
